@@ -1,65 +1,65 @@
-# Generador de Informes de Espirometría
+# Spirometry Report Generator
 
-Aplicación de escritorio para agilizar la generación de informes médicos de espirometría computarizada. Desarrollada para uso en hospitales y centros de salud.
+Desktop application to streamline the generation of medical spirometry reports. Developed for use in hospitals and healthcare centers.
 
-## 🎯 Propósito
+## 🎯 Purpose
 
-Esta aplicación fue creada para agilizar el flujo de trabajo en el hospital donde trabajo, permitiendo generar informes de espirometría de forma rápida y estructurada. Beneficia tanto al personal médico como a secretaría, permitiendo tener los informes de los pacientes e historial clínico disponibles más rápidamente.
+This application was created to streamline the workflow at the hospital where I work, enabling fast and structured spirometry report generation. It benefits both medical staff and secretarial personnel, making patient reports and medical records available more quickly.
 
-## ✨ Características
+## ✨ Features
 
-- **Generación rápida de informes**: Crea documentos Word con un solo clic
-- **Interfaz intuitiva**: Diseñada con CustomTkinter para facilitar el uso
-- **Soporte para múltiples patrones respiratorios**: Normal, Obstructivo, Restrictivo, Mixto
-- **Test de broncodilatador**: Opción para marcar resultados positivos
-- **Carga por Excel**: Procesamiento de lotes de pacientes desde archivos Excel
-- **Caminata de 6 minutos**: Integración opcional con test de esfuerzo
-- **Informes para mutual**: Generación automática de documentos adicionales para mutuales
-- **Texto grande y legible**: Optimizado para pacientes mayores con mejor espaciado y tipografía
+- **Fast report generation**: Creates Word documents with a single click
+- **Intuitive interface**: Designed with CustomTkinter for ease of use
+- **Multiple respiratory pattern support**: Normal, Obstructive, Restrictive, Mixed
+- **Bronchodilator test**: Option to mark positive results
+- **Excel batch loading**: Process patient batches from Excel files
+- **6-minute walk test**: Optional integration with exercise testing
+- **Insurance reports**: Automatic generation of additional documents for insurance companies
+- **Large, readable text**: Optimized for elderly patients with better spacing and typography
 
-## � Capturas de Pantalla
+## 📸 Screenshots
 
-### Interfaz Principal
-Interfaz moderna con tema oscuro, diseñada para facilitar el ingreso de datos médicos.
+### Main Interface
+Modern dark-themed interface designed to facilitate medical data entry.
 
-![Interfaz Principal](screenshots/01-interfaz-principal.png)
+![Main Interface](screenshots/01-interfaz-principal.png)
 
-### Flujo de Trabajo Completo
-Formulario completado con datos de paciente, patrón obstructivo moderado y opción de broncodilatador positivo marcada.
+### Complete Workflow
+Form filled with patient data, moderate obstructive pattern, and bronchodilator positive option marked.
 
-![Formulario Completo](screenshots/02-formulario-completo.png)
+![Complete Form](screenshots/02-formulario-completo.png)
 
-### Generación Exitosa
-Confirmación de informes generados correctamente, listos para entregar al paciente.
+### Successful Generation
+Confirmation of successfully generated reports, ready to deliver to the patient.
 
-![Generación Exitosa](screenshots/03-generacion-exitosa.png)
+![Success Message](screenshots/03-generacion-exitosa.png)
 
-## �📋 Requisitos
+## 📋 Requirements
 
 - Python 3.8+
-- Windows 7 o superior
+- Windows 7 or higher
 
-## 🚀 Instalación
+## 🚀 Installation
 
-### Opción 1: Ejecutable (Recomendado)
-1. Descargar `GeneradorInformesRespiratorios.exe` desde la carpeta `dist/`
-2. Colocar en la ubicación deseada
-3. Ejecutar directamente
+### Option 1: Executable (Recommended)
+1. Download `SpirometryReportGenerator.exe` from the `dist/` folder
+2. Place it in the desired location
+3. Run directly
 
-### Opción 2: Desde código fuente
+### Option 2: From source code
 ```bash
-# Clonar repositorio
-git clone https://github.com/TU_USUARIO/GeneradorInformesRespiratorios.git
-cd GeneradorInformesRespiratorios
+# Clone repository
+git clone https://github.com/tonysoprano33/espiro-informes.git
+cd espiro-informes
 
-# Instalar dependencias
+# Install dependencies
 pip install -r requirements.txt
 
-# Ejecutar
+# Run
 python main.py
 ```
 
-## 📦 Dependencias
+## 📦 Dependencies
 
 ```
 customtkinter>=5.0.0
@@ -68,45 +68,46 @@ pandas>=1.5.0
 openpyxl>=3.0.0
 ```
 
-## 📝 Uso
+## 📝 Usage
 
-1. **Ingresar datos del paciente**: Nombre, DNI, médico derivante
-2. **Completar valores**: SO2, FC
-3. **Seleccionar patrón**: Normal, Obstructivo, Restrictivo o Mixto
-4. **Marcar opciones**: Broncodilatador positivo, incluir caminata, etc.
-5. **Generar informe**: Click en "Generar Informe" o cargar desde Excel
+1. **Enter patient data**: Name, ID, referring physician
+2. **Complete values**: SpO2, Heart Rate
+3. **Select pattern**: Normal, Obstructive, Restrictive, or Mixed
+4. **Mark options**: Positive bronchodilator, include walk test, etc.
+5. **Generate report**: Click "Generate Report" or load from Excel
 
-Los informes se guardan automáticamente en la carpeta `Informes/AAAA-MM-DD/`
+Reports are automatically saved to the `Informes/YYYY-MM-DD/` folder
 
-## 🏥 Contexto de Uso
+## 🏥 Usage Context
 
-Aplicación desarrollada para uso profesional en hospitales y centros de salud donde se realizan estudios de función respiratoria. Facilita:
+Application developed for professional use in hospitals and healthcare centers where respiratory function studies are performed. It facilitates:
 
-- Reducción del tiempo de generación de informes
-- Estandarización de formatos
-- Mejor organización del historial clínico
-- Flujo de trabajo optimizado entre médicos y personal administrativo
+- Reduced report generation time
+- Format standardization
+- Better organization of medical records
+- Optimized workflow between physicians and administrative staff
 
-## 🔧 Estructura del Proyecto
+## 🔧 Project Structure
 
 ```
 espiro/
-├── main.py                      # Aplicación principal
-├── requirements.txt             # Dependencias
-├── README.md                    # Este archivo
+├── main.py                      # Main application
+├── requirements.txt             # Dependencies
+├── README.md                    # This file
+├── screenshots/                # UI screenshots
 ├── dist/
-│   └── GeneradorInformesRespiratorios.exe  # Ejecutable
-└── Informes/                    # Carpeta de salida (generada automáticamente)
+│   └── GeneradorInformesRespiratorios.exe  # Executable
+└── Informes/                    # Output folder (auto-generated)
 ```
 
-## 📄 Licencia
+## 📄 License
 
-Uso interno / Propietario
+Internal use / Proprietary
 
-## 👤 Autor
+## 👤 Author
 
-Desarrollado por un profesional de la salud para optimizar el trabajo diario en el hospital.
+Developed by a healthcare professional to optimize daily work at the hospital.
 
 ---
 
-*Optimizando el flujo de trabajo médico, un informe a la vez.*
+*Optimizing medical workflow, one report at a time.*

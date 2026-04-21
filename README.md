@@ -17,7 +17,24 @@ Esta aplicación fue creada para agilizar el flujo de trabajo en el hospital don
 - **Informes para mutual**: Generación automática de documentos adicionales para mutuales
 - **Texto grande y legible**: Optimizado para pacientes mayores con mejor espaciado y tipografía
 
-## 📋 Requisitos
+## � Capturas de Pantalla
+
+### Interfaz Principal
+Interfaz moderna con tema oscuro, diseñada para facilitar el ingreso de datos médicos.
+
+![Interfaz Principal](screenshots/01-interfaz-principal.png)
+
+### Flujo de Trabajo Completo
+Formulario completado con datos de paciente, patrón obstructivo moderado y opción de broncodilatador positivo marcada.
+
+![Formulario Completo](screenshots/02-formulario-completo.png)
+
+### Generación Exitosa
+Confirmación de informes generados correctamente, listos para entregar al paciente.
+
+![Generación Exitosa](screenshots/03-generacion-exitosa.png)
+
+## �📋 Requisitos
 
 - Python 3.8+
 - Windows 7 o superior
